@@ -1,7 +1,7 @@
 {
   "name": "sweet-sally-be/forms-bundle",
   "description": "Extra add ons for Symfony forms",
-  "version": "0.015",
+  "version": "0.016",
   "type": "symfony-bundle",
   "minimum-stability": "stable",
   "keywords": [
@@ -23,7 +23,7 @@
     "symfony/dependency-injection": "^8",
     "symfony/config": "^8",
     "symfony/http-kernel": "^8",
-    "symfony/form": "8",
+    "symfony/form": "^8",
     "symfony/options-resolver": "^8"
   },
   "require-dev": {
